@@ -1,9 +1,9 @@
 # TightCast
 
-The public pages for TightCast, a podcast player for Android: https://frostcall.github.io/tightcast/
+The public pages for TightCast, a podcast player for Android: https://tightcast.com/
 
-- [Privacy Policy](https://frostcall.github.io/tightcast/privacy)
-- [Terms of Use](https://frostcall.github.io/tightcast/terms)
-- [Join the test](https://frostcall.github.io/tightcast/testers)
+- [Privacy Policy](https://tightcast.com/privacy)
+- [Terms of Use](https://tightcast.com/terms)
+- [Join the test](https://tightcast.com/testers)
 
 The app's source is not in this repository.
