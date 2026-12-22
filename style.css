@@ -113,3 +113,17 @@ ul.also li { margin:6px 0; }
 .site-footer { padding-top:20px; padding-bottom:40px; border-top:1px solid var(--line); font-size:.9rem; color:var(--muted); }
 .site-footer p { margin:0 0 6px; }
 .site-footer a { margin-right:14px; }
+
+/* Home page */
+.home-hero { display:grid; grid-template-columns:1fr 250px; gap:32px; align-items:center; padding-top:28px; padding-bottom:12px; }
+.home-hero h1 { font-size:2.3rem; margin-top:14px; }
+.home-hero .hero-shot { margin:0; }
+.app-icon { display:block; border-radius:16px; }
+.hl { color:#2e9e3f; }
+@media (prefers-color-scheme: dark) { .hl { color:#7bdc6e; } }
+.features h2 { margin-top:0; }
+@media (max-width:640px) {
+  .home-hero { grid-template-columns:1fr; gap:20px; }
+  .home-hero h1 { font-size:1.9rem; }
+  .home-hero .hero-shot { max-width:280px; }
+}
