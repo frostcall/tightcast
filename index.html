@@ -1,135 +1,190 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>TightCast – podcasts, with less to sit through</title>
+<title>TightCast — More podcast. Less noise.</title>
 <meta name="description" content="TightCast is an Android podcast player that trims dead air, levels volume, starts after the theme music and finds the ads, all on your phone. No account, no ads, no analytics.">
 <link rel="canonical" href="https://tightcast.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="TightCast">
-<meta property="og:title" content="TightCast – podcasts, with less to sit through">
+<meta property="og:title" content="TightCast — More podcast. Less noise.">
 <meta property="og:description" content="An Android podcast player that trims dead air, levels volume, starts after the theme music and finds the ads, all on your phone.">
 <meta property="og:url" content="https://tightcast.com/">
 <meta property="og:image" content="https://tightcast.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/icon-192.png">
-<link rel="stylesheet" href="style.css"></head>
+<meta name="theme-color" content="#060d16">
+<link rel="stylesheet" href="style.css">
+<script src="player.js" defer></script>
+</head>
 <body>
-<nav class="site-nav" aria-label="Site">
-  <a class="brand" href="./">TightCast</a>
-  <a href="#features">Features</a>
-  <a href="#pricing">Free and Pro</a>
-  <a href="testers">Join the test</a>
-  <a href="privacy">Privacy</a>
-</nav>
-<main>
-<section class="hero home-hero">
-  <div>
-    <img class="app-icon" src="img/icon-192.png" width="72" height="72" alt="">
-    <h1>Podcasts, with <span class="hl">less to sit through</span></h1>
-    <p class="lede">TightCast is a podcast player for Android that trims the dead air, evens out the volume, starts after the theme music and finds the ads. All of it happens on your phone.</p>
-    <div class="actions">
-      <a class="cta" href="testers">Join the test</a>
-      <a class="btn-secondary" href="#features">See what it does</a>
-    </div>
-    <p class="small">Coming to Google Play · Android 10 and newer · No account needed</p>
-  </div>
-  <figure class="hero-shot"><img class="shot" src="img/player.jpg" width="540" height="960" alt="The TightCast player: an episode playing at 1.2×, with two ads marked in amber on the scrubber and a Skip ad button."></figure>
-</section>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="wrap mast">
+  <a class="brand" href="index.html" aria-label="TightCast home">
+  <svg width="40" height="36" viewBox="2 3 20 18" fill="none" stroke-linecap="round" stroke-width="1.8" aria-hidden="true">
+    <path d="M3.4 7.8v4M6.4 4.8v10M9.4 6.8v6" stroke="#4cc2ff"/>
+    <path d="M13.4 4.9v9.8M15.85 6.35v6.9M18.3 7.8v4M20.75 9.25v1.1" stroke="#7cdb6e"/>
+    <path fill="#ffb300" d="M4 17.6h4.305l-1.428 3H4a1.5 1.5 0 010-3Zm5.523 0h5.182l-1.428 3H8.095Zm6.4 0H20.2a1.5 1.5 0 010 3h-5.705Z"/>
+  </svg>TightCast</a>
+  <nav aria-label="Main">
+    <a href="#features">Features</a>
+    <a href="#pricing">Free &amp; Pro</a>
+    <a href="#faq">FAQ</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <a href="testers.html" class="pill outline">Join the test <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+</header>
+  <main id="main"><div class="orbit">
 
-<section id="features" class="features" aria-label="Features">
-  <div class="feature">
-    <div>
-      <h2>Ads, found on your phone</h2>
-      <p>TightCast listens to each episode you download and marks the ads on the scrubber, including the ones the hosts read themselves and the ones inserted just for your download.</p>
-      <p>Tap <b>Skip ad</b> to jump past one, or let TightCast skip them for you. Every skip has an Undo, and nothing about what you listen to leaves your phone.</p>
-    </div>
-    <figure><img class="shot" loading="lazy" src="img/episode.jpg" width="540" height="960" alt="An episode's page: 2 ads found, 3 minutes 5 seconds to skip."></figure>
-  </div>
-  <div class="feature">
-    <div>
-      <h2>Dead air trimmed, volume evened out</h2>
-      <p>Long pauses are shortened as you listen, streaming or downloaded, and TightCast tells you how much time it has saved. Quiet guests and loud hosts are brought to the same level.</p>
-      <p>Speed runs from 0.8× to 3×, and each show can keep its own settings.</p>
-    </div>
-    <figure><img class="shot" loading="lazy" src="img/sound.jpg" width="540" height="960" alt="The sound controls: playback speed at 1.2× and dead air trimming set to Medium."></figure>
-  </div>
-  <div class="feature">
-    <div>
-      <h2>Starts at the start</h2>
-      <p>Once TightCast has heard a show twice, it knows the opening theme and can begin each new episode right after it.</p>
-      <p>You choose how it treats ads for every show, or one show at a time: skip them, suggest them, or leave them alone.</p>
-    </div>
-    <figure><img class="shot" loading="lazy" src="img/ad-settings.jpg" width="540" height="960" alt="The Intro and ads settings: skip ads, include host-read ads, aggressiveness and background ad check."></figure>
-  </div>
-  <div class="feature">
-    <div>
-      <h2>A transcript for any episode</h2>
-      <p>The same on-phone listening that finds the ads can write out the episode. Follow along as it plays, or tap a line to jump there.</p>
-    </div>
-    <figure><img class="shot" loading="lazy" src="img/transcript.jpg" width="540" height="960" alt="A transcript following the episode as it plays."></figure>
-  </div>
-  <div class="feature">
-    <div>
-      <h2>A full podcast player underneath</h2>
-      <p>Everything you expect is here, and you can bring your shows over from another app in one step.</p>
-      <ul class="also">
-        <li>Subscribe, download and Up Next</li>
-        <li>Playlists, folders, favorites and filters</li>
-        <li>Android Auto and Chromecast</li>
-        <li>Sleep timer, widgets and a foldable layout</li>
-      </ul>
-    </div>
-    <figure><img class="shot" loading="lazy" src="img/podcasts.jpg" width="540" height="960" alt="The Podcasts tab: a grid of nine shows with unplayed counts."></figure>
-  </div>
-</section>
+    <section class="hero wrap" aria-labelledby="title">
+      <div class="intro">
+        <h1 id="title">More podcast.<br><span>Less noise.</span></h1>
+        <p>TightCast skips ads, trims dead air, and evens out the volume. All on your Android phone.</p>
+        <div class="actions">
+          <a class="pill primary" href="testers.html">
+            <svg class="android" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m17.55 8.3 2.2-3.8a.46.46 0 0 0-.8-.46l-2.23 3.85a12.13 12.13 0 0 0-9.44 0L5.05 4.04a.46.46 0 1 0-.8.46l2.2 3.8C2.88 10.21.4 13.78 0 18.03h24c-.4-4.25-2.88-7.82-6.45-9.73ZM6.49 14.55a1 1 0 1 1 0-2 1 1 0 0 1 0 2Zm11.02 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg>
+            Join the test
+          </a>
+          <button class="pill listen" id="listen"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path class="play-icon" fill="currentColor" stroke="none" d="M9.6 7.5 17 12l-7.4 4.5Z"/><path class="pause-icon" d="M10 8v8m4-8v8"/></svg><span>Play demo</span></button>
+        </div>
+        <small>Android 10+ <i>·</i> Coming to Google Play</small>
+      </div>
 
-<section class="panel">
-  <h2>Private by design</h2>
-  <ul class="needs">
-    <li>No account, no sign-in.</li>
-    <li>No ads in the app and no analytics.</li>
-    <li>Finding ads, trimming silence and writing transcripts all run on your phone. Your episodes are never uploaded.</li>
-  </ul>
-  <p style="margin-top:12px">The details are in the <a href="privacy">Privacy Policy</a>.</p>
-</section>
+      <section class="device" id="player" aria-label="Interactive podcast demo">
+        <div class="screen">
+          <div class="status" aria-hidden="true">9:30<span class="camera"></span>
+            <svg viewBox="0 0 44 14" fill="currentColor"><path d="M1 5q6-6 13 0l-6.5 8Zm14 7h11V1Z"/><rect x="30" y="3" width="13" height="8" rx="1.8" fill="none" stroke="currentColor"/><path d="M32 5h8v4h-8zM43 6h1v2h-1z"/></svg>
+          </div>
+          <div class="screen-head">
+            <svg class="glyph levels" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4m4-9v14m5-17v20m5-16v12m4-9v6"/></svg>
+            <span>Demo player</span>
+            <button class="icon" id="info" aria-label="How to use the demo" title="How to use the demo"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/></svg></button>
+          </div>
+          <img class="cover" src="img/signal.webp" alt="Signal Drift podcast cover with radio telescopes at sunset" width="650" height="650">
+          <h2>The Midnight Signal</h2>
+          <p>Signal Drift</p>
+          <audio id="audio" src="signal-drift.mp3" preload="metadata"></audio>
+          <div class="progress">
+            <div class="rail"><span id="played"></span><span class="sponsor"></span></div>
+            <input type="range" aria-label="Playback position" min="0" max="30" step="0.1" value="0" id="seek">
+          </div>
+          <div class="times"><span id="at">0:00</span><span id="left">−0:30</span></div>
+          <div class="transport">
+            <button id="back" aria-label="Back 10 seconds"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M15 5a12 12 0 1 1-11 9M15 1l-5 4 5 4Z" fill="none"/><text x="16" y="21">10</text></svg></button>
+            <button id="play" aria-label="Play demo"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path class="play-icon" d="M7 4.6Q7 3 8.5 4L21 11.1Q22 12 21 12.9L8.5 20Q7 21 7 19.4Z"/><path class="pause-icon" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button>
+            <button id="forward" aria-label="Forward 10 seconds"><svg class="glyph" viewBox="0 0 32 32" aria-hidden="true"><path d="M17 5a12 12 0 1 0 11 9M17 1l5 4-5 4Z"/><text x="16" y="21">10</text></svg></button>
+          </div>
+          <div class="tools">
+            <button id="speed"><strong>1×</strong>Speed</button>
+            <button id="skip"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 11 7-11 7Zm15 0v14"/></svg><span>Skip ad</span></button>
+            <button id="read"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18M3 10h13M3 15h18M3 20h9"/></svg>Transcript</button>
+          </div>
+          <div class="note" role="status">1 sample ad marked</div>
+          <noscript><p>Enable JavaScript to play the demo.</p></noscript>
+        </div>
+      </section>
+    </section>
+    </div>
+    <ul class="benefits wrap">
+      <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3 9 8 11 5-2 8-6 8-11V5zM9 12l2 2 4-5"/></svg>On-device processing</li>
+      <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M2 21v-1a5 5 0 0 1 5-5h4c3 0 5 2 5 5v1M17 7l5 5m0-5-5 5"/></svg>No account</li>
+      <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3l18 18M9 4h10q3 0 3 3v10M16 20H5q-3 0-3-3V7M6 16l2-4m4-4 6 5"/></svg>No in-app ads</li>
+      <li><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2l20 20M9 5c6-2 11 3 13 7l-3 4M6 6l-4 6q5 9 14 6M9.5 10A3 3 0 0 0 14 14"/></svg>No analytics</li>
+    </ul>
 
-<section id="pricing">
-  <h2>Free and Pro</h2>
-  <p>TightCast is free to use, with no ads. <b>TightCast Pro</b> is a single purchase of $4.99 in the US (the price varies by country). It is not a subscription.</p>
-  <table class="tiers">
-    <thead><tr><th scope="col">What you get</th><th scope="col" class="t">Free</th><th scope="col" class="t">Pro</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">The whole podcast player, Android Auto and Chromecast</th><td class="t yes">✓</td><td class="t yes">✓</td></tr>
-      <tr><th scope="row">Dead air trimmed and volume evened out</th><td class="t yes">✓</td><td class="t yes">✓</td></tr>
-      <tr><th scope="row">Episodes start after the theme music</th><td class="t yes">✓</td><td class="t yes">✓</td></tr>
-      <tr><th scope="row">Ads found and shown, with a Skip ad button</th><td class="t yes">✓</td><td class="t yes">✓</td></tr>
-      <tr><th scope="row">Transcripts</th><td class="t yes">✓</td><td class="t yes">✓</td></tr>
-      <tr><th scope="row">Ads skipped for you automatically</th><td class="t">50 episodes</td><td class="t yes">✓</td></tr>
-    </tbody>
-  </table>
-</section>
+    <section id="features" class="wrap section tour">
+      <div>
+        <p class="label">Inside TightCast</p>
+        <h2>Listen your way.</h2>
+        <div class="chapters">
+          <details open data-img="episode" data-alt="Two ads detected on a downloaded episode">
+            <summary>Skip the ad break</summary>
+            <p>TightCast checks downloads for ads, including host reads and ads inserted just for you. Amber marks show where they are. Tap <b>Skip ad</b>, or have TightCast skip automatically. Undo takes you right back.</p>
+          </details>
+          <details data-img="sound" data-alt="Playback speed and levels of silence trimming">
+            <summary>Trim pauses and balance voices</summary>
+            <p>Shorten long silences, bring a quiet guest up to the host’s volume, and choose a speed from 0.8× to 3×. Each show can remember its own settings, whether you stream or download.</p>
+          </details>
+          <details data-img="ad-settings" data-alt="Intro and ad settings with controls for host reads">
+            <summary>Start after the theme music</summary>
+            <p>After two episodes, TightCast can recognize a show’s recurring intro and start where the conversation begins. Choose how to handle ads across your library or for one show at a time.</p>
+          </details>
+          <details data-img="transcript" data-alt="Episode transcript with the current line highlighted">
+            <summary>Jump to a line in the transcript</summary>
+            <p>Generate a transcript on your phone. Follow the words as the episode plays, or tap a line to replay the part you missed.</p>
+          </details>
+          <details data-img="podcasts" data-alt="A library of nine example podcasts">
+            <summary>Bring your shows with you</summary>
+            <p>Import your subscriptions with an OPML file. Organize shows with folders, playlists, favorites, and filters. Queue episodes for Android Auto or Chromecast, or set a sleep timer for tonight.</p>
+          </details>
+        </div>
+      </div>
+      <figure><button id="enlarge" aria-label="Enlarge app screenshot"><img id="shot" src="img/episode.jpg" width="540" height="960" alt="Two ads detected on a downloaded episode" loading="lazy"><svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6m-6 0 6-6M4 14v6h6m0-6-6 6"/></svg></button></figure>
+    </section>
 
-<section>
-  <h2>Questions</h2>
-  <dl class="faq">
-    <dt>When can I get it?</dt>
-    <dd>TightCast is in testing now and is coming to Google Play. To try it early, <a href="testers">join the test</a>.</dd>
-    <dt>Does it find every ad?</dt>
-    <dd>No. It finds most of them and is careful not to cut into the show. When it misses one, tap Skip ad; when it gets one wrong, Undo puts you right back, and it learns from both.</dd>
-    <dt>Does checking for ads use my battery or data?</dt>
-    <dd>It uses no data, because nothing is uploaded. It checks the start of each new episode right away and does the rest while your phone is charging, and it pauses if the phone gets warm.</dd>
-    <dt>Is there an iPhone version?</dt>
-    <dd>Not yet. Android comes first.</dd>
-  </dl>
-</section>
-
-<h2>Support</h2>
-<p>Questions, problems or ideas: <a href="mailto:support@tightcast.com?subject=TightCast">support@tightcast.com</a>. Please say which phone you use and what you were doing.</p>
-</main>
-
-<footer class="site-footer">
-  <p>TightCast is made by Frostcall LLC. Questions: <a href="mailto:support@tightcast.com">support@tightcast.com</a></p>
-  <p><a href="./">Home</a><a href="testers">Join the test</a><a href="privacy">Privacy Policy</a><a href="terms">Terms of Use</a></p>
-  <p>TightCast plays podcasts from their publishers' own feeds. It is not affiliated with or endorsed by any podcast, publisher, Apple or Google. The shows pictured are made up for these screenshots.</p>
+    <section id="pricing">
+      <div class="wrap section split">
+        <div>
+          <p class="label">Free &amp; Pro</p>
+          <h2>Free to listen.<br>One optional upgrade.</h2>
+          <p>Try automatic ad skipping on 50 episodes. After that, you can keep skipping ads by hand for free or unlock unlimited automatic skips.</p>
+          <p><b>TightCast Pro costs $4.99 once</b> in the US. Prices vary by country. No subscription.</p>
+          <a class="pill primary" href="testers.html">Join the test <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a>
+        </div>
+        <table aria-label="Free and Pro features">
+          <thead><tr><th scope="col">Features</th><th scope="col">Free</th><th scope="col">Pro</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Player, Android Auto &amp; Chromecast</th><td>✓</td><td>✓</td></tr>
+            <tr><th scope="row">Silence trimming &amp; volume leveling</th><td>✓</td><td>✓</td></tr>
+            <tr><th scope="row">Intro skipping</th><td>✓</td><td>✓</td></tr>
+            <tr><th scope="row">Transcripts</th><td>✓</td><td>✓</td></tr>
+            <tr><th scope="row">Ad detection &amp; manual skips</th><td>✓</td><td>✓</td></tr>
+            <tr><th scope="row">Automatic ad skipping</th><td>50 episodes</td><td>Unlimited</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+    <section class="wrap section split" id="faq">
+      <div><p class="label">FAQ</p><h2>Quick answers.</h2><p>Something else on your mind? Email <a href="mailto:support@tightcast.com?subject=TightCast">support@tightcast.com</a>. For a bug, include your phone model and what you were doing.</p></div>
+      <div>
+        <details><summary>When can I get TightCast?</summary><p>TightCast is in closed testing for Android 10 and newer, with a Google Play release planned. You can <a href="testers.html">join the test</a> now.</p></details>
+        <details><summary>Does it catch every ad?</summary><p>No. It can miss an ad or mistake part of a show for one. Use Skip ad or Undo to correct it. TightCast learns from those corrections on your phone.</p></details>
+        <details><summary>What about battery life and data?</summary><p>Ad detection runs on downloaded audio. TightCast checks the beginning first, saves the rest for when your phone is charging, and pauses if the phone gets warm. Streaming and downloading episodes still use data.</p></details>
+        <details><summary>Where does my listening history go?</summary><p>It stays on your phone. TightCast has no analytics and never uploads your episodes for processing. Your phone connects to publishers to fetch feeds and audio. Read the <a href="privacy.html">Privacy Policy</a> for details.</p></details>
+        <details><summary>Is there an iPhone version?</summary><p>Not yet. TightCast is starting on Android.</p></details>
+      </div>
+    </section>
+  </main>
+  <dialog id="help" aria-labelledby="about">
+    <button class="close" aria-label="Close">×</button>
+    <h2 id="about">Try the demo</h2>
+    <p>Press play to hear a 30-second fictional podcast with synthetic voices. The amber section is a sample sponsor break. Tap <b>Skip ad</b> before the break to skip it automatically or during the ad to jump ahead. <b>Undo</b> reverses your choice.</p>
+    <p>Tap the speed to change it, or open the transcript to jump to a line. This sample uses fixed timestamps. The Android app finds ads on your phone.</p>
+  </dialog>
+  <dialog id="transcript" aria-labelledby="lines">
+    <button class="close" aria-label="Close">×</button>
+    <h2 id="lines">The Midnight Signal</h2>
+    <p>Select a line to play from there.</p>
+    <button data-time="0"><time>0:00</time>You’re listening to Signal Drift. Tonight, a mystery.</button>
+    <button data-time="4.5"><time>0:04</time>Every night at two sixteen, our telescope picked up a strange little pulse.</button>
+    <button data-time="10.4"><time>0:10</time>This episode is sponsored by Moonbeam Coffee. For mornings that start at midnight.</button>
+    <button data-time="17.1"><time>0:17</time>So we turned the dish away from the stars. And there it was again.</button>
+    <button data-time="22.4"><time>0:22</time>Turns out, our first contact was with the automatic sprinkler in the parking lot.</button>
+  </dialog>
+  <dialog id="viewer" aria-label="TightCast screenshot"><button class="close" aria-label="Close">×</button><img alt=""></dialog>
+<footer class="wrap">
+  <div class="foot-links">
+    <a class="brand" href="index.html" aria-label="TightCast home">
+  <svg width="40" height="36" viewBox="2 3 20 18" fill="none" stroke-linecap="round" stroke-width="1.8" aria-hidden="true">
+    <path d="M3.4 7.8v4M6.4 4.8v10M9.4 6.8v6" stroke="#4cc2ff"/>
+    <path d="M13.4 4.9v9.8M15.85 6.35v6.9M18.3 7.8v4M20.75 9.25v1.1" stroke="#7cdb6e"/>
+    <path fill="#ffb300" d="M4 17.6h4.305l-1.428 3H4a1.5 1.5 0 010-3Zm5.523 0h5.182l-1.428 3H8.095Zm6.4 0H20.2a1.5 1.5 0 010 3h-5.705Z"/>
+  </svg>TightCast</a>
+    <a href="testers.html">Join the test</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="mailto:support@tightcast.com">support@tightcast.com</a>
+  </div>
+  <p>© 2026 Frostcall LLC. TightCast plays podcasts from their publishers’ own feeds. It is not affiliated with or endorsed by any podcast, publisher, Apple or Google. The shows pictured are fictional.</p>
 </footer>
-</body></html>
+</body>
+</html>
