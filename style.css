@@ -160,7 +160,7 @@ footer {border-top:1px solid var(--line);padding-block:38px;color:var(--muted)}
 .foot-links .brand {margin-right:auto;color:white;font-size:21px}
 footer p {font-size:13px;margin-top:24px}
 
-/* The tester guide and policies share a reading layout. */
+/* The download page and policies share a reading layout. */
 .subpage {background:radial-gradient(ellipse at 65% 0%,#12313f,transparent 440px),var(--ink)}
 .article {max-width:730px;padding-block:70px 100px;overflow-wrap:anywhere}
 .article h2 {font-size:25px;line-height:1.25;margin:2em 0 .55em;letter-spacing:-.015em}
@@ -254,4 +254,14 @@ time {font-variant-numeric:tabular-nums;color:var(--sky)}
 @media (prefers-reduced-motion:reduce) {
   :root {scroll-behavior:auto}
   button,a {transition:none}
+}
+@media (max-width:440px) {
+  .actions {gap:16px;font-size:15px}
+  .actions .primary {padding:14px 15px;gap:7px}
+}
+@media (max-width:365px) {
+  .actions {font-size:14px;gap:12px}
+  .actions .primary {padding:13px 14px}
+  .actions .android {display:none}
+  .listen {gap:6px}
 }
